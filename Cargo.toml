@@ -1,0 +1,21 @@
+[package]
+name = "server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.37", features = ["full"] }
+
+axum = { version = "0.7", features = ["ws"] }
+
+sqlx = { version = "0.7", features = [
+  "runtime-tokio-rustls",
+  "postgres",
+  "uuid",
+  "chrono"
+] }
+
+dotenvy = "0.15"
+
+bytes = "1.6"
+uuid = { version = "1.7", features = ["v4"] }
