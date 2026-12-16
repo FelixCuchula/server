@@ -1,0 +1,2 @@
+[alias]
+ormfe = "run --bin cli --"
